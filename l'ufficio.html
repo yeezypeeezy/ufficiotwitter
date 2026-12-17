@@ -1,0 +1,111 @@
+<html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape Room - L'Ufficio 1A</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #34495e;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.5);
+        }
+        .griglia-postazioni {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .postazione {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .postazione:hover {
+            background-color: #d35400;
+        }
+        #messaggio-ricerca {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0;
+            min-height: 30px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .input-sezione {
+            margin-top: 30px;
+            border-top: 2px solid #7f8c8d;
+            padding-top: 20px;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: none;
+            width: 200px;
+            text-align: center;
+        }
+        button.verifica-btn {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #2ecc71;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button.verifica-btn:hover {
+            background-color: #27ae60;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>L'UFFICIO 1A</h1>
+    <h2>RISOLVI L'ENIGMA PER SCAPPARE</h2>
+    <p>Esplora le 10 postazioni dell'ufficio e cerca nelle cassette i 5 fogli colorati per comporre il codice.</p>
+
+    <div class="griglia-postazioni">
+        <button class="postazione" onclick="cercaPostazione(1)">Postazione 1</button>
+        <button class="postazione" onclick="cercaPostazione(2)">Postazione 2</button>
+        <button class="postazione" onclick="cercaPostazione(3)">Postazione 3</button>
+        <button class="postazione" onclick="cercaPostazione(4)">Postazione 4</button>
+        <button class="postazione" onclick="cercaPostazione(5)">Postazione 5</button>
+        <button class="postazione" onclick="cercaPostazione(6)">Postazione 6</button>
+        <button class="postazione" onclick="cercaPostazione(7)">Postazione 7</button>
+        <button class="postazione" onclick="cercaPostazione(8)">Postazione 8</button>
+        <button class="postazione" onclick="cercaPostazione(9)">Postazione 9</button>
+        <button class="postazione" onclick="cercaPostazione(10)">Postazione 10</button>
+    </div>
+
+    <div id="messaggio-ricerca">Clicca su una postazione per iniziare a cercare...</div>
+
+   
+    <div class="input-sezione">
+        <h3>INSERISCI IL CODICE A QUATTRO CIFRE</h3>
+        <input type="text" id="codiceInput" placeholder="Esempio: 0000" maxlength="4">
+        <button class="verifica-btn" id="verifica">Sblocca Porta</button>
+	
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
